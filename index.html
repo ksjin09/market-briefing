@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <title>미국증시 브리핑 | 2026.12.10</title>
+  <title>미국증시 브리핑 | 2026.12.11</title>
   <style>
     * { margin: 0; padding: 0; box-sizing: border-box; }
     body { font-family: 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif; background: #0d1117; color: #e6edf3; min-height: 100vh; padding: 40px 20px; }
@@ -27,10 +27,6 @@
     .badge.record { background: rgba(63, 185, 80, 0.15); color: #3fb950; border-color: rgba(63, 185, 80, 0.3); }
     .badge.neg { background: rgba(248, 81, 73, 0.15); color: #f85149; border-color: rgba(248, 81, 73, 0.3); }
     .weekly-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; margin-bottom: 32px; }
-    .weekly-card { background: #161b22; border: 1px solid #21262d; border-radius: 10px; padding: 14px 16px; display: flex; justify-content: space-between; align-items: center; }
-    .weekly-label { font-size: 12px; color: #8b949e; }
-    .weekly-val { font-size: 16px; font-weight: 700; color: #3fb950; }
-    .weekly-val.down { color: #f85149; }
     .issue-list { margin-bottom: 32px; }
     .issue-item { background: #161b22; border: 1px solid #21262d; border-radius: 10px; padding: 18px 20px; margin-bottom: 10px; display: flex; gap: 14px; align-items: flex-start; }
     .issue-icon { font-size: 20px; flex-shrink: 0; margin-top: 1px; }
@@ -52,70 +48,70 @@
 <body>
 <div class="container">
   <div class="header">
-    <div class="date">📊 US Market Briefing · 2026.12.10 (목) 기준 · 12/9(수) 미국장</div>
+    <div class="date">📊 US Market Briefing · 2026.12.11 (금) 기준 · 12/10(목) 마감</div>
     <h1>미국증시 일일 브리핑</h1>
-    <div class="subtitle">연준 0.25%p 금리 인상 + 2027년 추가 인상 2회 예고 → S&amp;P 장중 -1.4%까지 밀렸다 보합 회복</div>
+    <div class="subtitle">Fed 금리 인상 다음 날, 끈적한 CPI(3.7%)와 AI 불안이 겹치며 3대 지수 일제히 3% 안팎 급락</div>
   </div>
 
   <div class="section-title">지수 현황</div>
   <div class="index-grid">
     <div class="index-card down">
       <div class="index-name">DOW JONES</div>
-      <div class="index-value">50,735.17</div>
-      <div class="index-change down">▼ -0.01%</div>
-      <div class="index-pts">-3.63pt</div>
-      <div class="badge">보합</div>
+      <div class="index-value">49,148.59</div>
+      <div class="index-change down">▼ -3.13%</div>
+      <div class="index-pts">-1,586.58pt</div>
+      <div class="badge neg">11월 5일 이후 최악</div>
     </div>
-    <div class="index-card">
+    <div class="index-card down">
       <div class="index-name">S&amp;P 500</div>
-      <div class="index-value">7,258.07</div>
-      <div class="index-change">▲ +0.01%</div>
-      <div class="index-pts">+0.99pt</div>
-      <div class="badge">장중 -1.4% 후 회복</div>
+      <div class="index-value">7,046.57</div>
+      <div class="index-change down">▼ -2.91%</div>
+      <div class="index-pts">-211.50pt</div>
+      <div class="badge neg">고점 대비 -9.9%</div>
     </div>
-    <div class="index-card">
+    <div class="index-card down">
       <div class="index-name">NASDAQ</div>
-      <div class="index-value">24,063.38</div>
-      <div class="index-change">▲ +0.16%</div>
-      <div class="index-pts">+37.28pt</div>
-      <div class="badge record">반도체 견인</div>
+      <div class="index-value">23,334.34</div>
+      <div class="index-change down">▼ -3.03%</div>
+      <div class="index-pts">-729.04pt</div>
+      <div class="badge neg">AI주 동반 약세</div>
     </div>
   </div>
 
   <div class="section-title">주요 이슈</div>
   <div class="issue-list">
     <div class="issue-item">
+      <div class="issue-icon">🔥</div>
+      <div><div class="issue-title">11월 CPI 연 3.7% — 인플레이션 고착</div><div class="issue-body">헤드라인 CPI는 에너지 가격 하락으로 전월 대비 -0.1%였지만, 전년 대비 3.7%로 높은 수준이 유지됐어. 근원 CPI는 전월 대비 +0.2%, 전년 대비 2.9%로 끈적한 흐름. 예상과 큰 차이는 없었지만 &quot;물가가 안 잡힌다&quot;는 확인이 매도의 방아쇠가 됐어.</div></div>
+    </div>
+    <div class="issue-item">
       <div class="issue-icon">🏦</div>
-      <div><div class="issue-title">연준, 올해 두 번째 금리 인상 — 4.00~4.25%</div><div class="issue-body">FOMC가 만장일치로 기준금리를 0.25%p 올렸어. 점도표는 2027년 말까지 0.5%p(두 차례) 추가 인상을 시사해 9월의 '동결' 전망에서 확 매파로 돌아섰지. 워시 의장은 연준이 인플레이션 대응에서 '뒤처지지 않았다'며 2% 복귀 의지를 강조했어.</div></div>
+      <div><div class="issue-title">Fed 25bp 인상 후폭풍 — 2027년 추가 인상 시사</div><div class="issue-body">Fed는 전날(12/9) 기준금리를 4.00~4.25%로 0.25%p 만장일치 인상했고, 점도표는 내년 최소 두 차례 추가 인상을 가리켜. 트레이더들은 한때 2027년 세 차례 인상과 1월 인상 가능성까지 베팅했어. 긴축이 4년 강세장을 끝낼 수 있다는 우려가 시장 전반으로 번졌어.</div></div>
     </div>
     <div class="issue-item">
-      <div class="issue-icon">🎢</div>
-      <div><div class="issue-title">발표 직후 급락 → 마감 직전 원점 복귀</div><div class="issue-body">S&amp;P 500은 발표 뒤 최대 1.4% 밀렸다가 전부 되찾아 보합으로 끝났어. 인상 자체는 이미 반영돼 있었고, 시장은 '얼마나 더'에 반응한 셈. VIX는 21.83에서 20.73으로 오히려 내려갔어.</div></div>
-    </div>
-    <div class="issue-item">
-      <div class="issue-icon">📉</div>
-      <div><div class="issue-title">10년물 금리 5% 아래로, 주택시장은 16년 만의 최저</div><div class="issue-body">10년물 국채금리는 5.00%에서 약 4.94%로 내려앉았어. 반면 기존주택 판매는 16년여 만의 가장 느린 속도로 줄어 고금리 부담이 실물로 번지는 중이야. 트럼프 대통령은 계속 금리 인하를 압박하고 있어 연준과의 긴장도 변수.</div></div>
+      <div class="issue-icon">🤖</div>
+      <div><div class="issue-title">AI 버블 불안 재점화 — 데이터센터 중단·엔비디아 리스크</div><div class="issue-body">엔비디아는 첨단 AI 칩의 중국 유출 의혹으로 젠슨 황 CEO가 하원 정보위 비공개 청문회에 세 번째로 출석했어. 네오클라우드 Nscale의 웨스트버지니아 데이터센터, Rowan Digital의 텍사스 300MW 프로젝트가 잇따라 멈추면서 AI 인프라 투자 지속성에도 의문이 커졌어. S&amp;P 500 종목의 약 95%가 하락한 전방위 매도였어.</div></div>
     </div>
   </div>
 
   <div class="section-title">주목 종목 / 섹터</div>
   <div class="stock-grid">
-    <div class="stock-card"><div class="stock-ticker">MU</div><div class="stock-name">마이크론</div><div class="stock-desc">약 11% 급등하며 나스닥 상승을 이끌었어. 자사주 매입 제한 해제 소식이 재료로 꼽혔고, 반도체 섹터 전반이 강했어(엔비디아도 장중 +1%대).</div></div>
-    <div class="stock-card"><div class="stock-ticker">MSFT</div><div class="stock-name">마이크로소프트</div><div class="stock-desc">약 4% 하락. EU 집행위가 Azure 클라우드를 디지털시장법상 '게이트키퍼'로 지정하면서 규제 부담 우려가 커졌어.</div></div>
-    <div class="stock-card"><div class="stock-ticker">AVGO</div><div class="stock-name">브로드컴</div><div class="stock-desc">장 마감 후 실적 발표. 시장은 매출이 전년 대비 거의 두 배인 348억 달러 수준일 것으로 기대 중이라, 오늘 밤 AI 반도체 심리를 좌우할 이벤트야.</div></div>
-    <div class="stock-card"><div class="stock-ticker">WOOF / CHWY</div><div class="stock-name">펫코 · 츄이</div><div class="stock-desc">펫코는 연말 분기 이익 전망이 기대에 못 미쳐 20% 넘게 급락. 반면 츄이는 약 28% 급등하며 같은 업종 안에서 극단적으로 갈렸어.</div></div>
+    <div class="stock-card"><div class="stock-ticker">NVDA</div><div class="stock-name">엔비디아 (약 -5.5%)</div><div class="stock-desc">중국 칩 유출 의혹과 CEO 청문회 부담으로 급락. 지연 제출된 분기보고서(10-Q)에 'CEO 상실'이 리스크 요인으로 명시된 점도 투자심리를 흔들었어.</div></div>
+    <div class="stock-card"><div class="stock-ticker">AVGO</div><div class="stock-name">브로드컴 (+2%)</div><div class="stock-desc">폭락장 속 드문 상승. AI 칩 매출이 245% 급증한 223억 달러로 실적·매출 모두 예상치를 웃돌았고, 이번 분기 약 260억 달러를 전망했어.</div></div>
+    <div class="stock-card"><div class="stock-ticker">CIEN</div><div class="stock-name">시에나 (-11.6%)</div><div class="stock-desc">광통신 장비업체 시에나는 분기 이익이 기대에 못 미치며 두 자릿수 급락. AI 인프라 관련주에 대한 기대치가 얼마나 높은지 보여준 사례야.</div></div>
+    <div class="stock-card"><div class="stock-ticker">HOUSING</div><div class="stock-name">주택 건설주</div><div class="stock-desc">Builders FirstSource -6.7%, Lennar -4.3%. 금리 인상 기조가 길어지면 모기지 금리도 높게 유지될 거란 우려가 직격탄이 됐어.</div></div>
   </div>
 
-  <div class="notice">⚠️ 오늘(12/10 목) 밤 11월 CPI 발표 예정 — 뜨겁게 나오면 2027년 인상 경로가 굳어지고, 식으면 긴축 장기화 우려가 완화될 수 있어.</div>
+  <div class="notice">⚠️ VIX 26.23 (+26.5%)로 올해 최대급 일일 급등. 달러지수는 2025년 3월 이후 최고, 원/달러 1,325.86원(+0.67%). 비트코인은 4만 7천 달러 아래로 밀렸어.</div>
 
   <div class="section-title">단기 시장 시각</div>
   <div class="outlook"><p>
-    <strong>긍정 요인:</strong> 예상된 인상은 소화 완료 — 장중 급락분을 다 되돌렸고 VIX·10년물 금리 모두 하락. 반도체(마이크론·엔비디아)의 AI 수요 모멘텀은 여전히 살아 있어.<br/><br/>
-    <strong>주의 요인:</strong> 2027년 추가 인상 시사로 '긴축 장기화'가 공식화됐어. 10년물 5% 안팎의 고금리는 고밸류 기술주와 주택 경기에 부담이고, 빅테크 규제(MS)와 엔비디아 관련 리스크도 잠재해 있어. 이번 주 S&amp;P는 -0.5%.<br/><br/>
-    <strong>결론:</strong> 방향성은 CPI와 브로드컴 실적이 정할 가능성이 커. 당분간은 지수보다 종목 장세 — 금리 민감도가 낮고 실적이 보이는 반도체 중심으로 선별 접근이 나아 보여.
+    <strong>긍정 요인:</strong> 유가(WTI) 약세로 헤드라인 물가는 전월 대비 하락했고, 10년물 국채금리도 장중 4.99%까지 튀었다가 4.92%대로 되돌아왔어. 브로드컴처럼 실적이 받쳐주는 AI 기업은 여전히 매수세를 받는다는 점도 확인됐어.<br/><br/>
+    <strong>주의 요인:</strong> Fed가 추가 인상을 예고한 상황에서 근원 물가가 끈적해 1월 인상 베팅이 커지고 있어. AI 데이터센터 프로젝트 중단, 엔비디아 규제 리스크, 오라클 신용 불안 등 AI 사이클의 균열 신호가 계속 쌓이는 중이고, 대형 신규 상장주의 보호예수 해제 물량도 대기 중이야.<br/><br/>
+    <strong>결론:</strong> S&amp;P 500이 고점 대비 -9.9%로 조정 영역(-10%) 문턱에 섰어. '금리 인상 + AI 밸류에이션 재평가'라는 이중 압력이 풀리기 전까지는 변동성 장세가 이어질 가능성이 커. 무리한 저가 매수보다 현금 비중과 실적 확인이 우선인 구간.
   </p></div>
 
-  <div class="footer">데이터 출처: US Stock Info(Yahoo Finance), AP, Reuters, CNBC, BNN Bloomberg, The Motley Fool · 생성일시: 2026.12.10</div>
+  <div class="footer">데이터 출처: US Stock Info(market overview), AP, Yahoo Finance, Benzinga, STL.News · 생성일시: 2026.12.11</div>
 </div>
 </body>
 </html>
